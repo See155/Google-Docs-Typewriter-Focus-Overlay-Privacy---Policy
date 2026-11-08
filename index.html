@@ -8,25 +8,64 @@
         body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
         h1 { border-bottom: 1px solid #eee; padding-bottom: 10px; }
         h2 { margin-top: 25px; }
+        code { background: #f4f4f4; padding: 2px 5px; border-radius: 3px; }
     </style>
 </head>
 <body>
     <h1>Google Docs Typewriter Focus Overlay - Privacy Policy</h1>
-    <p><strong>Last Updated:</strong> October 2026</p>
+    <p><strong>Last Updated:</strong> November 2026</p>
 
-    <h2>1. Data Collection Profile (0% Transmission)</h2>
-    <p>This extension does not collect, log, scrape, or transmit any user metrics, personal profiles, or online behavior information. No data ever leaves your local machine device.</p>
+    <h2>1. Overview</h2>
+    <p>Google Docs Typewriter Focus Overlay is a visual focus tool that places a tracking rail and status capsule under your typing cursor. It is designed to run primarily on your device. This policy describes what information is processed, what stays local, and the one optional network feature.</p>
 
-    <h2>2. Local Storage and Data Usage</h2>
-    <p>All user configurations (such as custom shape picks, whiteness densities, and capsule sizes) are stored entirely on your local machine using your browser's client-side cache (<code>chrome.storage.local</code>). We have no access to your settings or files.</p>
+    <h2>2. Information Processed On Your Device</h2>
+    <p>The extension processes the following information locally in your browser. It is not sent to us or to any server we control:</p>
+    <ul>
+        <li><strong>Settings and profiles</strong> — visual options (rail finish, glass density, capsule shape, audio profile, etc.) and named configuration slots.</li>
+        <li><strong>Cursor and mouse position</strong> — used only to keep the rail and capsule aligned with your typing caret.</li>
+        <li><strong>Key events</strong> — detected only to play mechanical typing sounds and to update local writing statistics (estimated word count, keystroke count, flow time). The actual characters you type are not recorded, stored, or transmitted.</li>
+        <li><strong>Page structure</strong> — the content script reads the page DOM solely to locate the active text field or editor and measure its bounds so the rail can size and position itself. It does not extract, store, or transmit the text, images, or other content of the pages you visit.</li>
+        <li><strong>Writing statistics and focus sessions</strong> — local counts (words, keystrokes, flow minutes, streaks, completed sessions) and timer state.</li>
+        <li><strong>Weather coordinates</strong> — if you enable weather and enter a city or ZIP, the resulting latitude and longitude are stored locally.</li>
+    </ul>
+    <p>All of the above is stored using <code>chrome.storage.local</code> in your browser. We have no access to it.</p>
 
-    <h2>3. Permissions</h2>
-    <p>The extension requests host permissions solely to detect active text cursor carets uniformly across web editors wherever you choose to type. It does not parse or track your browsing history or website text.</p>
+    <h2>3. Optional Weather Feature (Network Request)</h2>
+    <p>If you turn on the bottom-bar weather display and save a city or ZIP code:</p>
+    <ol>
+        <li>Your city or ZIP is sent to the <strong>Open-Meteo</strong> geocoding API (<code>geocoding-api.open-meteo.com</code>) to convert it into latitude and longitude.</li>
+        <li>Those coordinates are stored only in your browser.</li>
+        <li>The coordinates are then sent to the <strong>Open-Meteo</strong> forecast API (<code>api.open-meteo.com</code>) to retrieve the current temperature and weather condition for display.</li>
+    </ol>
+    <p>This is the only network transmission the extension makes. Weather data is used solely to show the forecast on the bottom bar. You can disable weather at any time, and no other user data is included in these requests.</p>
+    <p>Open-Meteo is a third-party service. Their own privacy practices apply to the requests they receive. See <a href="https://open-meteo.com" target="_blank" rel="noopener">open-meteo.com</a> for details.</p>
 
-    <h2>4. Third-Party Sharing</h2>
-    <p>Because everything runs locally in runtime memory client-side, we never sell, trade, or transfer any information to third parties, advertising networks, or data brokers.</p>
+    <h2>4. What We Do Not Collect</h2>
+    <p>We do not collect, store, or transmit:</p>
+    <ul>
+        <li>Personally identifiable information (name, email, address, age, ID numbers)</li>
+        <li>Health information</li>
+        <li>Financial or payment information</li>
+        <li>Authentication credentials or passwords</li>
+        <li>The content of your emails, documents, or chats</li>
+        <li>Your browsing history</li>
+        <li>The text you type</li>
+    </ul>
 
-    <h2>5. Contact Information</h2>
+    <h2>5. Third-Party Sharing</h2>
+    <p>We do not sell, trade, or transfer any user data to third parties, advertising networks, or data brokers. The only third-party service contacted is Open-Meteo, and only when you enable the optional weather feature as described above.</p>
+    <p>We do not use or transfer user data for purposes unrelated to the extension’s single purpose, and we do not use any data to determine creditworthiness or for lending.</p>
+
+    <h2>6. Permissions</h2>
+    <p>The extension requests host permissions solely to detect the active text cursor and editor bounds across web applications wherever you choose to type. It does not track your browsing history or extract the content of the pages you visit.</p>
+
+    <h2>7. Data Retention and Deletion</h2>
+    <p>All data remains in your browser. You can remove it at any time by clearing the extension’s storage via Chrome’s extension settings, or by uninstalling the extension (which removes its local storage).</p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>We may update this policy if the extension’s data practices change. The “Last Updated” date at the top will reflect the most recent revision.</p>
+
+    <h2>9. Contact Information</h2>
     <p>If you have any questions or requests regarding this Privacy Policy, please contact us at: <a href="mailto:Collegepolar@gmail.com">Collegepolar@gmail.com</a></p>
 </body>
 </html>
